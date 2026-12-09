@@ -2,13 +2,13 @@
 
 # Abdur Rehman Baig Computer Science Portfolio
 
+Cambridge Computer Science: My Projects Class Works And Notes
+
 ## My work
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| My projects | [(Files)](my-projects) | 1 | - |
-
-Newest file: [Class-Works](my-projects/Class-Works) (2026-12-09)
+| My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Built on CS with ZAK · https://cswithzak.com
 

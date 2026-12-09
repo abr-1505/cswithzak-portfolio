@@ -4,7 +4,11 @@
 
 ## My work
 
-Nothing saved yet. Programs I save from CS with ZAK appear here.
+| Course | Topic | Files | Languages |
+|---|---|---|---|
+| My projects | [(Files)](my-projects) | 1 | - |
+
+Newest file: [Class-Works](my-projects/Class-Works) (2026-12-09)
 
 Built on CS with ZAK · https://cswithzak.com
 

@@ -1,0 +1,18 @@
+// Saved from CS with ZAK · https://cswithzak.com/tools/python-runner
+
+ // there is no recursion in any sorting   
+// INSERTION SORT - Bharat's Fav code
+
+// x [ 8,3,9,2,5,6 ]  Addressing starts after the first element, if one then two, 0 then 1 ( see below comparison mein kaam ayga )
+
+PROCEDURE InsertSort()
+    DECLARE i,j,key: INTEGER         // Standard Variables ( can come with different names ) 
+    FOR i <- 1 TO 5
+       Key <-- x[i]
+       j <- i-1
+       WHILE (j>=0) AND (x[j]> key) DO
+          x[j+1]<- x[j]
+          j<-j-1
+       ENDWHILE
+       x[j+1]<-Key // Inset key A@ righht place 
+   NEXT i

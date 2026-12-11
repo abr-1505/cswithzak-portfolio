@@ -21,4 +21,4 @@ Built on CS with ZAK · https://cswithzak.com
 
 ## About me
 
-Write a few lines about yourself here. CS with ZAK never changes anything outside the block above.
+Hi I am ABR ! an undisputed Zakathian ( Student of Zafar Ali Khan ), This repository is for him, and that I submit my class works, and assignments as well.

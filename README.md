@@ -9,12 +9,12 @@ Cambridge Computer Science: A2 Level (9618), My Projects Class Works And Notes
 | Course | Topic | Files | Languages |
 |---|---|---|---|
 | A2 Level (9618) | [Programming](a2-level/programming) | 6 | Pseudocode, Python |
-| A2 Level (9618) | [Python Path](a2-level/python-path) | 2 | Python |
+| A2 Level (9618) | [Python Path](a2-level/python-path) | 3 | Python |
 | My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Languages: Pseudocode, Python
 
-Newest file: [step-10-a-multiplication-grid.py](a2-level/python-path/python/step-10-a-multiplication-grid.py) (2026-12-11)
+Newest file: [step-16-palindrome.py](a2-level/python-path/python/step-16-palindrome.py) (2026-12-11)
 
 Built on CS with ZAK · https://cswithzak.com
 

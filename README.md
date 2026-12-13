@@ -9,12 +9,12 @@ Cambridge Computer Science: A2 Level (9618), My Projects Class Works And Notes
 | Course | Topic | Files | Languages |
 |---|---|---|---|
 | A2 Level (9618) | [Programming](a2-level/programming) | 6 | Pseudocode, Python |
-| A2 Level (9618) | [Python Path](a2-level/python-path) | 5 | Python |
+| A2 Level (9618) | [Python Path](a2-level/python-path) | 6 | Python |
 | My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Languages: Pseudocode, Python
 
-Newest file: [step-19-procedure-drawline.py](a2-level/python-path/python/step-19-procedure-drawline.py) (2026-12-13)
+Newest file: [step-20-function-isprime.py](a2-level/python-path/python/step-20-function-isprime.py) (2026-12-13)
 
 Built on CS with ZAK · https://cswithzak.com
 

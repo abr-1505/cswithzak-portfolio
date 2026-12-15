@@ -8,13 +8,13 @@ Cambridge Computer Science: A2 Level (9618), My Projects Class Works And Notes
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| A2 Level (9618) | [Programming](a2-level/programming) | 7 | Pseudocode, Python |
+| A2 Level (9618) | [Programming](a2-level/programming) | 8 | Pseudocode, Python |
 | A2 Level (9618) | [Python Path](a2-level/python-path) | 6 | Python |
 | My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Languages: Pseudocode, Python
 
-Newest file: [Insert-sort---python.py](a2-level/programming/python/Insert-sort---python.py) (2026-12-15)
+Newest file: [Insertion-sort---Pseudocode.pseudo](a2-level/programming/pseudocode/Insertion-sort---Pseudocode.pseudo) (2026-12-15)
 
 Built on CS with ZAK · https://cswithzak.com
 

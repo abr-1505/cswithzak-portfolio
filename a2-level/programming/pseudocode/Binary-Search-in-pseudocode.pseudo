@@ -24,11 +24,11 @@ ENDFUNCTION
 DECLARE DataArray : ARRAY [0:9] OF INTEGER
 DECLARE RetVal, Value, Temp : INTEGER
 // Generate random values at every element location
-FOR Val <- 0 TO 9
-   DataArray[Val] <- INT(RAND(26)) +1
-NEXT Val
+FOR Value <- 0 TO 9
+   DataArray[Value] <- INT(RAND(26)) +1
+NEXT Value
 //Sort the array in ascending order using Bubble sort
-FOR Val <- 0 TO 9
+FOR Value <- 0 TO 9
    FOR RetVal <- 0 TO 8
       IF DataArray[RetVal] > DataArray[RetVal+1] THEN 
          Temp <- DataArray[RetVal]
@@ -36,18 +36,24 @@ FOR Val <- 0 TO 9
          DataArray[RetVal +1] <- Temp
       ENDIF
    NEXT RetVal
-NEXT Val
+NEXT Value
 //Print Array
-FOR Val <- 0 TO 9
-   OUTPUT DataArray[Val]
-NEXT Val
+FOR Value <- 0 TO 9
+   OUTPUT DataArray[Value]
+NEXT Value
 OUTPUT " "
 OUTPUT "Enter Value to search: "
-INPUT Val
-RetVal <- BSearch(DataArray, Val)
+INPUT Value
+RetVal <- BSearch(DataArray, Value)
 IF RetVal = -1 THEN
-   OUTPUT Val, " not found!"
+   OUTPUT Value, " not found!"
 ELSE
-   OUTPUT Val, " found at location: ", RetVal
+   OUTPUT Value, " found at location: ", RetVal
 ENDIF
 // END OF PROGRAM PSEUDOCODE
+
+//Understand the idea
+// First construct a function
+// then declare an array. populate it, then sort it using bubble / insertion sort 
+// Create a query for user and call funciton as an expression 
+// evaluate the result sinced the functions either returns -1 or mid ( location )

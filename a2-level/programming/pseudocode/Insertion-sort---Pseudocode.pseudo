@@ -1,4 +1,4 @@
-// Saved from CS with ZAK · https://cswithzak.com/tools/python-runner
+// Saved from CS with ZAK · https://cswithzak.com/tools/pseudocode-runner
 
 // *Insertion sort - Pseudocode*
 PROCEDURE InsertionSort(BYREF Arr : ARRAY OF INTEGER, BYVAL N : INTEGER)

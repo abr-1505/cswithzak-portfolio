@@ -8,13 +8,13 @@ Cambridge Computer Science: A2 Level (9618), My Projects Class Works And Notes
 
 | Course | Topic | Files | Languages |
 |---|---|---|---|
-| A2 Level (9618) | [Programming](a2-level/programming) | 11 | Pseudocode, Python |
+| A2 Level (9618) | [Programming](a2-level/programming) | 12 | Pseudocode, Python |
 | A2 Level (9618) | [Python Path](a2-level/python-path) | 9 | Python |
 | My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Languages: Pseudocode, Python
 
-Newest file: [step-24-fill-an-array.py](a2-level/python-path/python/step-24-fill-an-array.py) (2026-12-30)
+Newest file: [STEP-24-Fill-an-array.py](a2-level/programming/python/STEP-24-Fill-an-array.py) (2026-12-30)
 
 Built on CS with ZAK · https://cswithzak.com
 

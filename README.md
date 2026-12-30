@@ -9,12 +9,12 @@ Cambridge Computer Science: A2 Level (9618), My Projects Class Works And Notes
 | Course | Topic | Files | Languages |
 |---|---|---|---|
 | A2 Level (9618) | [Programming](a2-level/programming) | 11 | Pseudocode, Python |
-| A2 Level (9618) | [Python Path](a2-level/python-path) | 7 | Python |
+| A2 Level (9618) | [Python Path](a2-level/python-path) | 8 | Python |
 | My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Languages: Pseudocode, Python
 
-Newest file: [step-22-function-getmark.py](a2-level/python-path/python/step-22-function-getmark.py) (2026-12-30)
+Newest file: [step-23-a-global-counter.py](a2-level/python-path/python/step-23-a-global-counter.py) (2026-12-30)
 
 Built on CS with ZAK · https://cswithzak.com
 

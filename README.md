@@ -9,12 +9,12 @@ Cambridge Computer Science: A2 Level (9618), My Projects Class Works And Notes
 | Course | Topic | Files | Languages |
 |---|---|---|---|
 | A2 Level (9618) | [Programming](a2-level/programming) | 12 | Pseudocode, Python |
-| A2 Level (9618) | [Python Path](a2-level/python-path) | 14 | Python |
+| A2 Level (9618) | [Python Path](a2-level/python-path) | 15 | Python |
 | My Projects Class Works And Notes | [Class Works](my-projects-class-works-and-notes/Class-Works) | 1 | - |
 
 Languages: Pseudocode, Python
 
-Newest file: [step-29-frequency-count.py](a2-level/python-path/python/step-29-frequency-count.py) (2027-01-01)
+Newest file: [step-30-remove-duplicates.py](a2-level/python-path/python/step-30-remove-duplicates.py) (2027-01-01)
 
 Built on CS with ZAK · https://cswithzak.com
 
